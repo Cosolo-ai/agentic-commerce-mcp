@@ -1,9 +1,9 @@
 {
-  "name": "agentic-commerce",
+  "name": "sellpixel",
   "version": "0.1.0",
   "description": "Get a shop ready for AI buyers: dated checks, clean catalogue, product files, agent orders.",
   "mcpServers": {
-    "agentic-commerce": {
+    "sellpixel": {
       "httpUrl": "https://sell.loudpixel.ai/mcp"
     }
   }
