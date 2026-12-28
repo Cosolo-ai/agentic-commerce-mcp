@@ -33,7 +33,7 @@ claude mcp add --transport http sellpixel https://sell.loudpixel.ai/mcp
 
 ### Gemini CLI
 ```bash
-gemini extensions install https://github.com/Cosolo-ai/agentic-commerce-mcp
+gemini extensions install https://github.com/Cosolo-ai/sellpixel-mcp
 ```
 
 ## Safety & billing rules
